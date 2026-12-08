@@ -13,7 +13,9 @@ a unix executable is provided (compiled for macos, im not sure if it works on li
 run the following commands to run the executable on macos
 
 ```chmod +x /path/to/executable``` (makes file executable)
+
 ```xattr -d com.apple.quarantine``` (makes gatekeeper not freak out when file is run, or you can run the file, close the gatekeeper popup and clear the file in settings)
+
 ```/path/to/executable``` (runs executable)
 
 ### Required Dependencies: pillow
