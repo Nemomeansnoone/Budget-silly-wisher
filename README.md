@@ -10,7 +10,13 @@ created as coding practice for myself to learn a bit of python and tkinter, may 
 ## Run instructions
 a unix executable is provided (compiled for macos, im not sure if it works on linux), or you can choose to run the python file yourself
 
-## Required Dependencies: pillow
+run the following commands to run the executable on macos
+
+```chmod +x /path/to/executable``` (makes file executable)
+```xattr -d com.apple.quarantine``` (makes gatekeeper not freak out when file is run, or you can run the file, close the gatekeeper popup and clear the file in settings)
+```/path/to/executable``` (runs executable)
+
+### Required Dependencies: pillow
 
 windows:
 install python, then cd to the directory where budget silly wisher is and run
