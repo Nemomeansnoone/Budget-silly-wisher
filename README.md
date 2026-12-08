@@ -14,7 +14,7 @@ run the following commands to run the executable on macos
 
 ```chmod +x /path/to/executable``` (makes file executable)
 
-```xattr -d com.apple.quarantine``` (makes gatekeeper not freak out when file is run, or you can run the file, close the gatekeeper popup and clear the file in settings)
+```xattr -d com.apple.quarantine``` (makes gatekeeper not freak out when file is run, or you can run the file, close the gatekeeper popup and clear the file in system settings>privacy and security>scroll to bottom and click "open anyway")
 
 ```/path/to/executable``` (runs executable)
 
