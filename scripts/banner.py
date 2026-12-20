@@ -14,8 +14,24 @@ valuethingies = {
     "1511": ("1511", "1.5 Phase 1", "1511.png", ["Zhongli"], ["Noelle", "Diona", "Yanfei"]),
     "1521": ("1521", "1.5 Phase 2", "1521.png", ["Eula"], ["Beidou", "Xingqiu", "Xinyan"]),
     "1611": ("1611", "1.6 Phase 1", "1611.png", ["Klee"], ["Barbara", "Fischl", "Sucrose"]),
-    "1621": ("1621", "1.6 Phase 2", "1621.png", ["kazuha"], ["Razor", "Bennett", "Rosaria"]),
-
+    "1621": ("1621", "1.6 Phase 2", "1621.png", ["Kazuha"], ["Razor", "Bennett", "Rosaria"]),
+    "2011": ("2011", "2.0 Phase 1", "2011.png", ["Ayaka"], ["Ningguang", "Chongyun", "Yanfei"]),
+    "2021": ("2021", "2.0 Phase 2", "2021.png", ["Yoimiya"], ["Diona", "Xinyan", "Sayu"]),
+    "2111": ("2111", "2.1 Phase 1", "2111.png", ["Raiden Shogun"], ["Sucrose", "Xiangling", "Kujou Sara"]),
+    "2121": ("2121", "2.1 Phase 2", "2121.png", ["Kokomi"], ["Beidou", "Xingqiu", "Rosaria"]),
+    "2211": ("2211", "2.2 Phase 1", "2211.png", ["Tartaglia"], ["Ningguang", "Chongyun", "Yanfei"]),
+    "2221": ("2221", "2.2 Phase 2", "2221.png", ["Hutao"], ["Diona", "Sayu", "Thoma"]),
+    "2311": ("2311", "2.3 Phase 1 (1)", "2311.png", ["Eula"], ["Bennett", "Noelle", "Rosaria"]),
+    "2312": ("2312", "2.3 Phase 1 (2)", "2312.png", ["Albedo"], ["Bennett", "Noelle", "Rosaria"]),
+    "2321": ("2321", "2.3 Phase 2", "2321.png", ["Itto"], ["Barbara", "Xiangling", "Gorou"]),
+    "2411": ("2411", "2.4 Phase 1 (1)", "2411.png", ["Xiao"], ["Ningguang", "Chongyun", "Yun Jun"]),
+    "2412": ("2412", "2.4 Phase 1 (2)", "2412.png", ["Shenhe"], ["Ningguang", "Chongyun", "Yun Jun"]),
+    "2421": ("2421", "2.4 Phase 2 (1)", "2421.png", ["Ganyu"], ["Beidou", "Xingqiu", "Yanfei"]),
+    "2422": ("2422", "2.4 Phase 2 (2)", "2422.png", ["Zhongli"], ["Beidou", "Xingqiu", "Yanfei"]),
+    "2511": ("2511", "2.5 Phase 1", "2511.png", ["Yae Miko"], ["Fischl", "Diona", "Thoma"]),
+    "2521": ("2521", "2.5 Phase 2 (1)", "2521.png", ["Kokomi"], ["Bennett", "Xinyan", "Kujou Sara"]),
+    "2522": ("2522", "2.5 Phase 2 (2)", "2522.png", ["Raiden Shogun"], ["Bennett", "Xinyan", "Kujou Sara"]),
+    "2611": ("2611", "2.6 Phase 1 (1)", "2611.png", ["Ayato"], ["Sucrose", "Xiangling", "Yun Jun"]),
 }
 
 def switch(id):
