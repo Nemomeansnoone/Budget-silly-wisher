@@ -14,7 +14,7 @@ run the following commands to run the executable on macos
 
 ```chmod +x /path/to/executable``` (makes file executable)
 
-```xattr -d com.apple.quarantine``` (makes gatekeeper not freak out when file is run, or you can run the file, close the gatekeeper popup and clear the file in system settings>privacy and security>scroll to bottom and click "open anyway")
+```xattr -d com.apple.quarantine /path/to/executable``` (makes gatekeeper not freak out when file is run, or you can run the file, close the gatekeeper popup and clear the file in system settings>privacy and security>scroll to bottom and click "open anyway")
 
 ```/path/to/executable``` (runs executable)
 
@@ -22,14 +22,17 @@ run the following commands to run the executable on macos
 
 windows:
 install python, then cd to the directory where budget silly wisher is and run
+```pip install pillow```
 ```python budget-silly-wisher.py```
 
 macos:
 cd to the directory where budget silly wisher is and run
+```pip3 install pillow```
 ```python3 budget-silly-wisher.py```
 
 linux:
 cd to the directory where budget silly wisher is and run
+```pip3 install pillow```
 ```python3 budget-silly-wisher.py```
 
 
