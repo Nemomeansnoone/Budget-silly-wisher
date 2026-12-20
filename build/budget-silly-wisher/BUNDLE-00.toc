@@ -1,3 +1,0 @@
-([('budget-silly-wisher',
-   '/Users/ichika/Documents/budget-silly-wisher/dist/budget-silly-wisher',
-   'EXECUTABLE')],)
