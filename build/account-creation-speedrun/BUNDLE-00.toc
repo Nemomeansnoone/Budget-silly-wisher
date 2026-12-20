@@ -1,0 +1,3 @@
+([('account-creation-speedrun',
+   '/Users/ichika/Documents/budget-silly-wisher/dist/account-creation-speedrun',
+   'EXECUTABLE')],)
