@@ -8,7 +8,7 @@ created as coding practice for myself to learn a bit of python and tkinter, may 
 
 
 ## Run instructions
-a unix executable is provided (compiled for macos, im not sure if it works on linux), or you can choose to run the python file yourself
+a macos executable is provided, or you can choose to run the python file yourself
 
 run the following commands to run the executable on macos
 
